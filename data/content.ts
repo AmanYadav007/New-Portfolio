@@ -8,6 +8,8 @@ export const profile = {
   email: "amanry3000@gmail.com",
   linkedin: "https://www.linkedin.com/in/aman-yadav-9144021a3/",
   github: "https://github.com/AmanYadav007",
+  instagram: "https://www.instagram.com/i_m.aman.yadav/",
+  bwithuEmail: "aman.y@bwithu.live",
   site: "https://bwithu.live",
   app: "https://app.bwithu.live",
   resume: "/Aman-Yadav-Resume.pdf",
@@ -101,18 +103,11 @@ export const otherProjects = [
     title: "QuickSideTool",
     stat: "300+ users",
     text: "A browser PDF and image toolkit that handles 500+ page files.",
-    href: "https://quicksidetool.online",
-    cta: "quicksidetool.online",
   },
   {
     title: "Image Resizer",
     stat: "300+ users",
-    text: "A browser extension for resizing images.",
-  },
-  {
-    title: "BwithU browser assistant",
-    stat: "Earlier version",
-    text: "Chrome side-panel extension and Electron app with real-time two-way voice (OpenAI and xAI Realtime APIs, interruptible replies), tab-aware actions with confirmation, and a serverless key proxy with quotas and rate limits.",
+    text: "A Chrome extension for resizing, optimizing and converting images, processed on your device.",
   },
 ];
 
@@ -173,8 +168,8 @@ export type Project = {
   metrics?: string[];
   href?: string;
   cta?: string;
+  links?: { label: string; href: string }[];
   featured?: boolean;
-  wide?: boolean;
 };
 
 export const projects: Project[] = [
@@ -188,35 +183,32 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    title: "Spotter AI product work",
-    kind: "Full-stack · 2025 – now",
-    text: "Sentinel driver app (Next.js, Django REST), Stripe checkout with a free plan, real-time FMCSA MC number validation, and LeadLoom, a Node.js lead pipeline into Slack and Brevo.",
-    metrics: ["Lighthouse mobile 26–63 → 77–88"],
-  },
-  {
-    title: "Accenture reusable framework",
-    kind: "Enterprise · 2021 – 2025",
-    text: "A reusable framework for Adobe Experience Manager sites, adopted across 15 projects.",
-    metrics: ["About 60% less implementation effort", "About 50% lower production cost"],
-  },
-  {
     title: "QuickSideTool",
     kind: "Side project",
     text: "A browser PDF and image toolkit that handles 500+ page files.",
     metrics: ["300+ users"],
-    href: "https://quicksidetool.online",
-    cta: "quicksidetool.online",
+    links: [
+      { label: "Website", href: "https://www.ilovetools.website/" },
+      { label: "Chrome Web Store", href: "https://chromewebstore.google.com/detail/quick-side-tool/ednlokciemgblchidkhbhhndphgjkoip" },
+    ],
   },
   {
     title: "Image Resizer",
     kind: "Side project",
-    text: "A browser extension for resizing images.",
+    text: "A compact Chrome extension for resizing, optimizing and converting images, processed on your device.",
     metrics: ["300+ users"],
+    links: [
+      { label: "Chrome Web Store", href: "https://chromewebstore.google.com/detail/image-resizer-resize-opti/bmooadknflpjeaagpaaclbcgdpgglagn" },
+    ],
   },
-  {
-    title: "BwithU browser assistant",
-    kind: "Earlier version",
-    wide: true,
-    text: "Chrome side-panel extension and Electron app with real-time two-way voice (OpenAI and xAI Realtime APIs), tab-aware actions with confirmation, and a serverless key proxy with quotas and rate limits.",
-  },
+];
+
+export const leadership = [
+  { title: "Product strategy & roadmap", proof: "Founder of BwithU, solo, end to end." },
+  { title: "Shipping & launch", proof: "A live product with real users, and a Product Hunt launch on 13 Jan 2027." },
+  { title: "Partnerships & grants", proof: "NVIDIA Inception member and Cartesia Startups Grant ($7,200+)." },
+  { title: "Leading people", proof: "Lead the customer support team and email marketing support at Spotter AI." },
+  { title: "Running an AI-agent team", proof: "Direct coding and marketing agents and review their work." },
+  { title: "Budget & cost ownership", proof: "BwithU runs on a ~$22/month server, with zero GPU for the face." },
+  { title: "Building in public", proof: "Founder voice on LinkedIn." },
 ];

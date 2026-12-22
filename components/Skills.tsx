@@ -1,4 +1,4 @@
-import { skills } from "@/data/content";
+import { leadership, skills } from "@/data/content";
 import { Reveal } from "./Reveal";
 
 export function Skills() {
@@ -23,6 +23,23 @@ export function Skills() {
             </Reveal>
           ))}
         </dl>
+        <div className="mt-20">
+          <Reveal>
+            <h3 className="text-2xl font-bold tracking-tight md:text-3xl">Founder &amp; leadership</h3>
+          </Reveal>
+          <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {leadership.map((l, i) => (
+              <li key={l.title}>
+                <Reveal delay={(i % 3) * 0.05} className="h-full">
+                  <div className="card h-full p-5">
+                    <h4 className="font-semibold tracking-tight text-accent-soft">{l.title}</h4>
+                    <p className="mt-2 text-sm text-muted">{l.proof}</p>
+                  </div>
+                </Reveal>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );

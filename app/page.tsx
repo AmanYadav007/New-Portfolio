@@ -16,7 +16,7 @@ const jsonLd = {
   jobTitle: "Product Engineer",
   url: "https://amanypolio.netlify.app/",
   email: `mailto:${profile.email}`,
-  sameAs: [profile.linkedin, profile.github, profile.site],
+  sameAs: [profile.linkedin, profile.github, profile.instagram, profile.site],
 };
 
 export default function Home() {

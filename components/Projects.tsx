@@ -11,11 +11,11 @@ export function Projects() {
           <p className="eyebrow">Work</p>
           <h2 className="h2 mt-4">Things I&apos;ve built.</h2>
         </Reveal>
-        <ul className="mt-12 grid gap-4 md:grid-cols-3">
+        <ul className="mt-12 grid gap-4 md:grid-cols-2">
           {projects.map((p, i) => {
             const internal = p.href?.startsWith("/");
             return (
-              <li key={p.title} className={p.featured ? "md:col-span-2" : p.wide ? "md:col-span-3" : ""}>
+              <li key={p.title} className={p.featured ? "md:col-span-2" : ""}>
                 <Reveal delay={(i % 3) * 0.06} className="h-full">
                   <div className={`card flex h-full flex-col p-6 ${p.featured ? "md:p-8" : ""}`} style={p.featured ? { borderColor: "#3b2a5c" } : undefined}>
                     <p className="text-sm font-semibold text-accent-soft">{p.kind}</p>
@@ -27,6 +27,15 @@ export function Projects() {
                           <li key={m} className="rounded-full bg-surface-2 px-3 py-1.5 text-sm font-medium">{m}</li>
                         ))}
                       </ul>
+                    )}
+                    {p.links && (
+                      <div className="mt-auto flex flex-wrap gap-x-5 gap-y-2 pt-6">
+                        {p.links.map((l) => (
+                          <a key={l.href} href={l.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-sm font-semibold hover:text-accent-soft">
+                            {l.label} <FiArrowUpRight aria-hidden />
+                          </a>
+                        ))}
+                      </div>
                     )}
                     {p.href && (
                       internal ? (

@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { FiArrowUpRight, FiFileText, FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
+import { FiArrowUpRight, FiFileText, FiGithub, FiInstagram, FiLinkedin, FiMail } from "react-icons/fi";
 import { profile } from "@/data/content";
 import { Reveal } from "./Reveal";
 
@@ -44,6 +44,9 @@ export function Hero() {
               </a>
               <a href={profile.github} target="_blank" rel="noopener noreferrer" className="btn">
                 <FiGithub aria-hidden /> GitHub
+              </a>
+              <a href={profile.instagram} target="_blank" rel="noopener noreferrer" className="btn">
+                <FiInstagram aria-hidden /> Instagram
               </a>
               <a href={`mailto:${profile.email}`} className="btn">
                 <FiMail aria-hidden /> Email
