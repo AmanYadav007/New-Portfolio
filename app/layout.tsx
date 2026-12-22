@@ -8,9 +8,9 @@ export const viewport: Viewport = {
   themeColor: "#09090b",
 };
 
-const title = "Aman Yadav | Product Engineer, Real-time AI";
+const title = "Aman Yadav | Product Engineer";
 const description =
-  "Product engineer building real-time AI products end to end. Founder of BwithU, an AI companion you video-call in the browser. Full-stack at Spotter AI. Mumbai, open to relocating to Seattle.";
+  "I'm Aman Yadav, a product engineer from Mumbai. I build things people use, from enterprise websites to real-time AI products. Full-stack at Spotter AI, founder of BwithU. Open to relocating to Seattle.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://amanypolio.netlify.app/"),

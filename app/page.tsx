@@ -1,11 +1,12 @@
-import { About } from "@/components/About";
-import { BwithU } from "@/components/BwithU";
+import { Beyond } from "@/components/Beyond";
+import { Contact } from "@/components/Contact";
 import { Experience } from "@/components/Experience";
 import { Footer } from "@/components/Footer";
 import { Hero } from "@/components/Hero";
 import { Nav } from "@/components/Nav";
 import { Projects } from "@/components/Projects";
 import { Skills } from "@/components/Skills";
+import { Story } from "@/components/Story";
 import { profile } from "@/data/content";
 
 const jsonLd = {
@@ -24,11 +25,12 @@ export default function Home() {
       <Nav />
       <main id="main">
         <Hero />
-        <BwithU />
-        <Experience />
+        <Story />
         <Projects />
+        <Experience />
         <Skills />
-        <About />
+        <Beyond />
+        <Contact />
       </main>
       <Footer />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />

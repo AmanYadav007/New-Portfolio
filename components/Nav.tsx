@@ -2,11 +2,11 @@ import Link from "next/link";
 import { profile } from "@/data/content";
 
 const links = [
-  { href: "/#bwithu", label: "BwithU" },
+  { href: "/#story", label: "About" },
+  { href: "/#projects", label: "Work" },
   { href: "/#experience", label: "Experience" },
-  { href: "/#projects", label: "Projects" },
   { href: "/#skills", label: "Skills" },
-  { href: "/#about", label: "About" },
+  { href: "/#contact", label: "Contact" },
 ];
 
 export function Nav() {
@@ -35,7 +35,7 @@ export function Nav() {
               </li>
             ))}
           </ul>
-          <Link href="/#contact" className="btn btn-primary ml-2 !min-h-10 !px-4 !text-sm">
+          <Link href="/#contact" className="btn btn-primary ml-2 !min-h-10 !px-4 !text-sm md:hidden">
             Contact
           </Link>
         </nav>

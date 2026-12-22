@@ -3,9 +3,9 @@ import { FiArrowUpRight } from "react-icons/fi";
 import { bwithuHighlights, decisions, howItWorks, profile, stats } from "@/data/content";
 import { Reveal } from "./Reveal";
 
-export function BwithU() {
+export function BwithUCase() {
   return (
-    <section id="bwithu" className="border-t border-line py-24 md:py-32">
+    <section id="bwithu" className="py-16 md:py-24">
       <div className="container-x">
         <Reveal>
           <p className="eyebrow">Founder project</p>

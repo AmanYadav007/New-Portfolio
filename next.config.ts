@@ -9,7 +9,7 @@ const nextConfig: NextConfig = {
       { source: "/contact", destination: "/#contact", permanent: true },
       { source: "/experience", destination: "/#experience", permanent: true },
       { source: "/skills", destination: "/#skills", permanent: true },
-      { source: "/projects", destination: "/#bwithu", permanent: true },
+      { source: "/projects", destination: "/#projects", permanent: true },
       { source: "/projects/:slug", destination: "/#projects", permanent: true },
       { source: "/browser-extension", destination: "/#projects", permanent: true },
     ];

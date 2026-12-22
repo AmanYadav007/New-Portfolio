@@ -1,8 +1,8 @@
 export const profile = {
   name: "Aman Yadav",
-  title: "Product Engineer · Real-time AI",
+  title: "Product Engineer",
   tagline:
-    "I build real-time AI products end to end, from the voice and the model to the face on screen. Most recently BwithU, an AI companion you video-call in the browser.",
+    "I build things people use, from enterprise websites to AI products. I start with the problem, not the code, and I like owning what I ship.",
   location: "Mumbai, India",
   relocation: "Open to relocating to Seattle",
   email: "amanry3000@gmail.com",
@@ -136,3 +136,87 @@ export const skills = [
 ];
 
 export const education = "M.Sc. Computer Science (2020–2022) and B.Sc. Computer Science (2017–2020), University of Mumbai.";
+
+export const story = [
+  "I'm Aman, a product engineer from Mumbai. I studied computer science at the University of Mumbai (B.Sc. 2017–2020, M.Sc. 2020–2022) and have been shipping production web code since 2020.",
+  "It started at Merkle, writing data crawlers and QA automation in Selenium. At Accenture I spent more than three years building 40+ enterprise websites, and a reusable framework that ended up in 15 projects and cut the effort by about 60%. After a short stint at Blis as a JavaScript support engineer, I joined Spotter AI as a full-stack engineer, where I own the company website and the Sentinel product site end to end.",
+  "Alongside the job I started BwithU, an AI companion you video-call in the browser, and built the whole thing myself. It taught me a lot about real-time systems, cost and product judgment.",
+];
+
+export const drives = [
+  { title: "What drives me", text: "I don't start with code. I start with the problem: messy requirements, real users, real constraints. I believe good software starts with empathy and ends with clarity." },
+  { title: "How I work", text: "AI-native. I set the approach, check the work and own what ships. I use Claude Code with custom agents, skills and MCP every day, and I stay close to users, including leading customer support at Spotter AI." },
+  { title: "What's next", text: "I want to build real-time AI products at an AI lab, where models are designed for it from the ground up. I'm based in Mumbai and open to relocating to Seattle." },
+];
+
+export const journey = [
+  { label: "Merkle", period: "2020–21" },
+  { label: "Accenture", period: "2021–25" },
+  { label: "Blis", period: "2025" },
+  { label: "Spotter AI", period: "2025–now" },
+  { label: "BwithU (founder)", period: "2025–now" },
+];
+
+export const beyondCode = [
+  { title: "Photography", text: "Composition teaches me balance in UI." },
+  { title: "Video", text: "I make videos and think in visual stories." },
+  { title: "Sketching", text: "I sketch ideas in a notebook before I code them." },
+  { title: "Psychology", text: "Psychology-inspired thinking shapes how I design products." },
+  { title: "Space", text: "I'm endlessly curious about space." },
+  { title: "Gaming", text: "Games taught me systems thinking and feedback loops." },
+];
+
+export type Project = {
+  title: string;
+  kind: string;
+  text: string;
+  metrics?: string[];
+  href?: string;
+  cta?: string;
+  featured?: boolean;
+  wide?: boolean;
+};
+
+export const projects: Project[] = [
+  {
+    title: "BwithU",
+    kind: "Founder project",
+    text: "An AI companion you video-call in the browser: a live 3D face and a real voice, in English, Hindi/Hinglish or Spanish. Built and run alone, live with real users. NVIDIA Inception member, launching on Product Hunt on 13 Jan 2027.",
+    metrics: ["595+ minutes of real calls", "Reply time 5.5 s → 3.8 s", "Cartesia Startups Grant, $7,200+"],
+    href: "/work/bwithu",
+    cta: "Read the case study",
+    featured: true,
+  },
+  {
+    title: "Spotter AI product work",
+    kind: "Full-stack · 2025 – now",
+    text: "Sentinel driver app (Next.js, Django REST), Stripe checkout with a free plan, real-time FMCSA MC number validation, and LeadLoom, a Node.js lead pipeline into Slack and Brevo.",
+    metrics: ["Lighthouse mobile 26–63 → 77–88"],
+  },
+  {
+    title: "Accenture reusable framework",
+    kind: "Enterprise · 2021 – 2025",
+    text: "A reusable framework for Adobe Experience Manager sites, adopted across 15 projects.",
+    metrics: ["About 60% less implementation effort", "About 50% lower production cost"],
+  },
+  {
+    title: "QuickSideTool",
+    kind: "Side project",
+    text: "A browser PDF and image toolkit that handles 500+ page files.",
+    metrics: ["300+ users"],
+    href: "https://quicksidetool.online",
+    cta: "quicksidetool.online",
+  },
+  {
+    title: "Image Resizer",
+    kind: "Side project",
+    text: "A browser extension for resizing images.",
+    metrics: ["300+ users"],
+  },
+  {
+    title: "BwithU browser assistant",
+    kind: "Earlier version",
+    wide: true,
+    text: "Chrome side-panel extension and Electron app with real-time two-way voice (OpenAI and xAI Realtime APIs), tab-aware actions with confirmation, and a serverless key proxy with quotas and rate limits.",
+  },
+];
