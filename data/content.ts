@@ -210,5 +210,5 @@ export const leadership = [
   { title: "Leading people", proof: "Lead the customer support team and email marketing support at Spotter AI." },
   { title: "Running an AI-agent team", proof: "Direct coding and marketing agents and review their work." },
   { title: "Budget & cost ownership", proof: "BwithU runs on a ~$22/month server, with zero GPU for the face." },
-  { title: "Building in public", proof: "Founder voice on LinkedIn." },
+  { title: "Building in public", proof: "Share the BwithU journey on LinkedIn; my top post reached 5,938 impressions." },
 ];
