@@ -16,6 +16,8 @@ export function BwithUCase() {
           </p>
           <div className="mt-6 flex flex-wrap gap-2 text-sm">
             <span className="rounded-full border border-line px-3 py-1 text-muted">NVIDIA Inception member</span>
+            <span className="rounded-full border border-line px-3 py-1 text-muted">AWS Activate, $10,000</span>
+            <span className="rounded-full border border-line px-3 py-1 text-muted">Cartesia Startups Grant</span>
             <span className="rounded-full border border-line px-3 py-1 text-muted">Launching on Product Hunt, 13 Jan 2027</span>
           </div>
           <div className="mt-8 flex flex-wrap gap-3">

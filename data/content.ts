@@ -19,7 +19,7 @@ export const stats = [
   { value: "595+", label: "minutes of real calls", note: "Users in India, the US and Europe." },
   { value: "5.5 s → 3.8 s", label: "median reply time", note: "Measured on real calls, about 30% faster." },
   { value: "$0", label: "GPU for the face", note: "One ~$22/month server plus pay-per-use GPU voice." },
-  { value: "$7,200+", label: "Cartesia Startups Grant", note: "Awarded to BwithU." },
+  { value: "$17,200+", label: "in startup credits", note: "AWS Activate $10,000 and Cartesia Startups Grant $7,200+." },
 ];
 
 export const howItWorks = [
@@ -177,7 +177,7 @@ export const projects: Project[] = [
     title: "BwithU",
     kind: "Founder project",
     text: "An AI companion you video-call in the browser: a live 3D face and a real voice, in English, Hindi/Hinglish or Spanish. Built and run alone, live with real users. NVIDIA Inception member, launching on Product Hunt on 13 Jan 2027.",
-    metrics: ["595+ minutes of real calls", "Reply time 5.5 s → 3.8 s", "Cartesia Startups Grant, $7,200+"],
+    metrics: ["595+ minutes of real calls", "Reply time 5.5 s → 3.8 s", "$17,200+ in credits: AWS Activate + Cartesia"],
     href: "/work/bwithu",
     cta: "Read the case study",
     featured: true,
@@ -206,7 +206,7 @@ export const projects: Project[] = [
 export const leadership = [
   { title: "Product strategy & roadmap", proof: "Founder of BwithU, solo, end to end." },
   { title: "Shipping & launch", proof: "A live product with real users, and a Product Hunt launch on 13 Jan 2027." },
-  { title: "Partnerships & grants", proof: "NVIDIA Inception member and Cartesia Startups Grant ($7,200+)." },
+  { title: "Partnerships & grants", proof: "NVIDIA Inception member; won AWS Activate ($10,000) and the Cartesia Startups Grant ($7,200+)." },
   { title: "Leading people", proof: "Lead the customer support team and email marketing support at Spotter AI." },
   { title: "Running an AI-agent team", proof: "Direct coding and marketing agents and review their work." },
   { title: "Budget & cost ownership", proof: "BwithU runs on a ~$22/month server, with zero GPU for the face." },
