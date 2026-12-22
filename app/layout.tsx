@@ -22,39 +22,39 @@ const comicNeue = Comic_Neue({
 });
 
 export const viewport: Viewport = {
-  themeColor: "#F8F7F4",
+  themeColor: "#08080a",
 };
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://amanypolio.netlify.app/'), // Placeholder base URL for relative images
   title: {
     template: "%s | Aman Yadav",
-    default: "Aman Yadav - Issue #01: The Origin Story",
+    default: "Aman Yadav - Product Engineer • Real-time AI Avatars & Voice • Full-Stack",
   },
-  description: "Problem-solving software engineer building scalable web products. Read Issue #01 of Aman's interactive comic-style portfolio.",
-  keywords: ["Software Engineer", "React", "Next.js", "TypeScript", "Frontend Developer", "Portfolio", "Creative Developer", "Comic Theme", "Full Stack"],
+  description: "I build modern web applications, browser extensions, AI-powered tools, and digital experiences used by businesses worldwide.",
+  keywords: ["Product Engineer", "Real-time AI", "AI Avatars", "Voice AI", "BwithU", "Full-Stack", "React", "Next.js", "TypeScript", "GSAP", "Chrome Extensions", "HTML5 Ads", "AdTech", "Aman Yadav"],
   authors: [{ name: "Aman Yadav", url: "https://www.linkedin.com/in/aman-yadav-9144021a3/" }],
   creator: "Aman Yadav",
   openGraph: {
     type: "website",
     locale: "en_US",
     url: "/",
-    title: "Aman Yadav - Issue #01",
-    description: "The origin story of a problem-solving software engineer. Interactive comic portfolio.",
+    title: "Aman Yadav - Product Engineer • Real-time AI Avatars & Voice • Full-Stack",
+    description: "I build modern web applications, browser extensions, AI-powered tools, and digital experiences used by businesses worldwide.",
     siteName: "Aman Yadav Portfolio",
     images: [
       {
         url: "/images/projects/profile.png",
         width: 1200,
         height: 630,
-        alt: "Aman Yadav - Software Engineer",
+        alt: "Aman Yadav - Product Engineer • Real-time AI Avatars & Voice • Full-Stack",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Aman Yadav - Software Engineer",
-    description: "The origin story of a problem-solving software engineer. Interactive comic portfolio.",
+    title: "Aman Yadav - Product Engineer • Real-time AI Avatars & Voice • Full-Stack",
+    description: "I build modern web applications, browser extensions, AI-powered tools, and digital experiences used by businesses worldwide.",
     creator: "@Amanyad57536099",
     images: ["/images/projects/profile.png"],
   },
@@ -84,7 +84,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${inter.variable} ${spaceGrotesk.variable} ${comicNeue.variable}`}>
-      <body className="antialiased font-body bg-paper text-ink selection:bg-accent selection:text-white">
+      <body className="antialiased font-body bg-background text-foreground selection:bg-accent selection:text-white">
         {children}
       </body>
     </html>

@@ -1,38 +1,24 @@
 @import "tailwindcss";
 
-@theme inline {
-  --color-paper: #F8F7F4;
-  /* --bg-light */
-  --color-ink: #111111;
-  /* --text-dark */
-  --color-accent: #7C3AED;
-  /* Deep Purple */
-  --color-accent-hover: #6D28D9;
+@theme {
+  --color-background: #09090b;
+  --color-foreground: #fafafa;
+  --color-muted: #18181b;
+  --color-muted-foreground: #a1a1aa;
+  --color-border: #27272a;
+  
+  --color-accent-blue: #4f8cff;
+  --color-accent-purple: #8b5cf6;
+  --color-accent-green: #22c55e;
+  --color-accent-amber: #f59e0b;
+  --color-accent-orange: #fb923c;
 
-  --color-bg-dark: #0E0E11;
-  --color-text-light: #F8F8F8;
+  --font-heading: var(--font-heading), sans-serif;
+  --font-body: var(--font-body), sans-serif;
 
-  --font-heading: var(--font-heading);
-  --font-body: var(--font-body);
-  --font-comic: var(--font-comic);
-
-  /* Comic Panel Utilities */
-  --shadow-comic: 4px 4px 0px 0px #111111;
-  --shadow-comic-hover: 6px 6px 0px 0px #111111;
-
-  --animate-slide-in: slide-in 0.6s cubic-bezier(0.25, 1, 0.5, 1);
-}
-
-@keyframes slide-in {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-spin-slow: spin 20s linear infinite;
+  --animate-spin-reverse: spin-reverse 15s linear infinite;
 }
 
 * {
@@ -42,87 +28,169 @@
 }
 
 html {
-  background: var(--color-paper);
+  background-color: #09090b;
+  color: #fafafa;
   scroll-behavior: smooth;
+  font-family: var(--font-body);
 }
 
 body {
-  background: var(--color-paper);
-  color: var(--color-ink);
+  background-color: #09090b;
+  color: #fafafa;
   font-family: var(--font-body);
   line-height: 1.6;
   overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Cursor support */
+@media (min-width: 768px) {
+  body.custom-cursor-active {
+    cursor: none;
+  }
+  body.custom-cursor-active a,
+  body.custom-cursor-active button,
+  body.custom-cursor-active select,
+  body.custom-cursor-active [role="button"] {
+    cursor: none;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
 }
 
 /* Typography Utilities */
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
+h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading);
   font-weight: 700;
-  letter-spacing: -0.02em;
-  text-transform: uppercase;
+  letter-spacing: -0.04em;
+  color: #ffffff;
 }
 
 h1 {
-  font-size: clamp(3rem, 8vw, 6rem);
-  line-height: 0.9;
+  font-size: clamp(2.8rem, 7vw, 5.5rem);
+  line-height: 1.05;
 }
 
 h2 {
-  font-size: clamp(2rem, 5vw, 4rem);
+  font-size: clamp(2rem, 5vw, 3.8rem);
+  line-height: 1.1;
 }
 
 p {
-  font-size: 1.125rem;
-  line-height: 1.7;
-  color: #333;
+  color: var(--color-muted-foreground);
 }
 
-/* Comic Utilities */
-.comic-border {
-  border: 3px solid var(--color-ink);
+/* Apple-style floating navigation styling */
+.nav-glass {
+  background: rgba(9, 9, 11, 0.7);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
 }
 
-.comic-shadow {
-  box-shadow: var(--shadow-comic);
+/* Neon grid editor layout style */
+.compiler-grid {
+  position: absolute;
+  inset: 0;
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 40px 40px;
+  background-position: center;
+  mask-image: radial-gradient(circle at center, black, transparent 75%);
+  -webkit-mask-image: radial-gradient(circle at center, black, transparent 75%);
 }
 
-.comic-shadow-hover:hover {
-  box-shadow: var(--shadow-comic-hover);
-  transform: translate(-2px, -2px);
-  transition: all 0.2s ease-out;
+/* Starfield canvas overlay */
+.starfield-stars {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: 
+    radial-gradient(1px 1px at 20px 30px, #fff, rgba(0,0,0,0)),
+    radial-gradient(1.5px 1.5px at 40px 70px, #fff, rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 50px 160px, #fff, rgba(0,0,0,0)),
+    radial-gradient(2px 2px at 80px 120px, rgba(255,255,255,0.7), rgba(0,0,0,0)),
+    radial-gradient(1px 1px at 110px 210px, #fff, rgba(0,0,0,0)),
+    radial-gradient(1.5px 1.5px at 150px 20px, rgba(255,255,255,0.8), rgba(0,0,0,0));
+  background-size: 240px 240px;
+  opacity: 0.15;
 }
 
-.comic-panel {
-  background: white;
-  border: 3px solid var(--color-ink);
-  box-shadow: var(--shadow-comic);
-  padding: 2rem;
+/* Skills Galaxy Orbit Animations */
+@keyframes spin-reverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
 }
 
-/* Container */
+.galaxy-orbit {
+  position: absolute;
+  border: 1px dashed rgba(255, 255, 255, 0.05);
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.galaxy-planet {
+  position: absolute;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+/* High-fidelity glowing cards */
+.glow-card-v2 {
+  background: rgba(24, 24, 27, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glow-card-v2:hover {
+  background: rgba(24, 24, 27, 0.6);
+  border-color: rgba(79, 140, 255, 0.3);
+  box-shadow: 0 0 40px rgba(79, 140, 255, 0.08);
+  transform: translateY(-2px);
+}
+
 .container {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 0 clamp(24px, 6vw, 96px);
+  padding: 0 clamp(16px, 5vw, 40px);
 }
 
-/* Section spacing - The Rhythm */
 section {
-  min-height: 100vh;
-  padding: clamp(96px, 12vh, 160px) 0;
-  /* Huge vertical breathing room */
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
+  position: relative;
 }
 
-/* Text Selection */
-::selection {
-  background: var(--color-accent);
-  color: white;
+/* Noise overlay */
+.noise-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.015;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
 }

@@ -6,11 +6,38 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
 gsap.registerPlugin(ScrollTrigger);
 
-const skills = [
-    { name: 'React', desc: 'Production SaaS & Dashboards' },
-    { name: 'APIs', desc: 'REST & GraphQL Integration' },
-    { name: 'Enterprise', desc: 'Compliance & Reliability' },
-    { name: 'AI', desc: 'Conversational Agents & LLMs' },
+interface SkillGroup {
+    category: string;
+    description: string;
+    items: string[];
+    useCase: string;
+}
+
+const skillGroups: SkillGroup[] = [
+    {
+        category: 'Frontend Engineering',
+        description: 'Building performant, highly interactive, and structured interfaces.',
+        items: ['HTML5 & CSS3', 'JavaScript (ES6+)', 'TypeScript', 'React', 'Next.js', 'Vue (Learning)'],
+        useCase: 'Developing creator analytics dashboards, static generation layouts, and responsive interfaces.'
+    },
+    {
+        category: 'AdTech & Rich Media',
+        description: 'Creating lightweight dynamic display ads and publisher integrations.',
+        items: ['HTML5 Banners', 'Celtra', 'DV360', 'DCO (Dynamic Optimization)', 'GSAP Animations', 'Google Ads'],
+        useCase: 'Deploying high-impact dynamic campaign creatives rendering within publisher weight limit rules.'
+    },
+    {
+        category: 'AI Collaboration',
+        description: 'Applying generative workflows to augment and accelerate implementation cycle speeds.',
+        items: ['ChatGPT Prompting', 'Claude SDKs', 'Cursor IDE', 'GitHub Copilot'],
+        useCase: 'Offloading boilerplate scripting to AI while maintaining complete ownership of software architecture, security verification, and performance debugging.'
+    },
+    {
+        category: 'Product Thinking',
+        description: 'Bridging code with user experiences and design structures.',
+        items: ['UI/UX Design', 'Figma Prototyping', 'Performance Auditing', 'Accessibility (a11y)'],
+        useCase: 'Collaborating directly with designer teams to wireframe layout systems and optimize conversion funnel steps.'
+    }
 ];
 
 export const Skills: React.FC = () => {
@@ -19,72 +46,85 @@ export const Skills: React.FC = () => {
 
     useEffect(() => {
         const ctx = gsap.context(() => {
-            // Floating animation for cards (parallax effect)
-            cardsRef.current.forEach((card, i) => {
-                if (card) {
-                    gsap.to(card, {
-                        y: 'random(-20, 20)',
-                        x: 'random(-10, 10)',
-                        rotation: 'random(-2, 2)',
-                        duration: 'random(3, 5)',
-                        repeat: -1,
-                        yoyo: true,
-                        ease: 'sine.inOut',
-                        delay: i * 0.5
-                    });
-
-                    // Mouse movement parallax (optional, keeping it simple first)
-                    // Could add event listener to containerRef for mousemove
-                }
-            });
-
-            // ScrollTrigger for section entry
+            // Scroll Trigger slide-in
             gsap.from(cardsRef.current, {
                 scrollTrigger: {
                     trigger: containerRef.current,
-                    start: 'top 80%',
+                    start: 'top 75%',
                 },
-                y: 100,
+                y: 60,
                 opacity: 0,
-                stagger: 0.2,
-                duration: 1,
-                ease: 'back.out(1.7)'
+                stagger: 0.15,
+                duration: 1.2,
+                ease: 'power3.out'
             });
-
         }, containerRef);
 
         return () => ctx.revert();
     }, []);
 
     return (
-        <section ref={containerRef} className="min-h-screen flex flex-col items-center justify-center bg-[#0B0D10] py-20 relative overflow-hidden">
-            <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-blue-900/10 via-transparent to-transparent opacity-50 pointer-events-none"></div>
+        <section ref={containerRef} className="py-32 bg-[#08080a] relative border-b border-white/5 overflow-hidden">
+            <div className="noise-bg"></div>
+            
+            {/* Background glowing gradients */}
+            <div className="absolute top-1/2 left-0 w-[400px] h-[400px] bg-indigo-950/15 rounded-full blur-[100px] pointer-events-none"></div>
 
-            <h2 className="text-4xl md:text-6xl font-bold mb-16 text-center text-white/90">
-                The Engineer.
-            </h2>
+            <div className="container relative z-10">
+                <div className="mb-16 text-center md:text-left">
+                    <span className="text-xs font-mono tracking-widest text-purple-400 uppercase mb-2 block">
+                        Capabilities
+                    </span>
+                    <h2 className="text-4xl md:text-5xl font-bold mb-4 tracking-tight">
+                        Core Skillset
+                    </h2>
+                    <p className="text-gray-400 max-w-xl">
+                        A structured breakdown of my competencies and how I apply them to build production-grade web products.
+                    </p>
+                </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 max-w-5xl mx-auto px-6 relative z-10">
-                {skills.map((skill, i) => (
-                    <div
-                        key={skill.name}
-                        ref={(el) => {
-                            if (el) cardsRef.current[i] = el;
-                        }}
-                        className="group relative p-8 rounded-2xl bg-white/5 border border-white/10 hover:border-blue-500/50 transition-all duration-300 hover:bg-white/10 cursor-default"
-                    >
-                        <h3 className="text-3xl font-bold mb-2 text-white group-hover:text-blue-400 transition-colors">
-                            {skill.name}
-                        </h3>
-                        <p className="text-lg text-gray-400 group-hover:text-gray-200 transition-colors">
-                            {skill.desc}
-                        </p>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    {skillGroups.map((group, i) => (
+                        <div
+                            key={group.category}
+                            ref={(el) => {
+                                if (el) cardsRef.current[i] = el;
+                            }}
+                            className="bg-[#12141a]/40 border border-white/5 hover:border-purple-500/20 hover:bg-[#12141a]/70 p-8 rounded-3xl transition-all duration-300 flex flex-col justify-between"
+                        >
+                            <div>
+                                <h3 className="text-2xl font-bold text-white mb-2">
+                                    {group.category}
+                                </h3>
+                                <p className="text-sm text-gray-400 leading-relaxed mb-6">
+                                    {group.description}
+                                </p>
 
-                        {/* Hover Glow Effect */}
-                        <div className="absolute inset-0 rounded-2xl bg-blue-500/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none blur-xl"></div>
-                    </div>
-                ))}
+                                <div className="flex flex-wrap gap-2 mb-6">
+                                    {group.items.map((item) => (
+                                        <span
+                                            key={item}
+                                            className="text-xs font-mono px-3 py-1 bg-white/5 border border-white/5 text-gray-300 rounded-full"
+                                        >
+                                            {item}
+                                        </span>
+                                    ))}
+                                </div>
+                            </div>
+
+                            <div className="pt-4 border-t border-white/5">
+                                <h4 className="text-[10px] font-mono uppercase tracking-widest text-purple-400 mb-1">
+                                    How I Apply It
+                                </h4>
+                                <p className="text-xs text-gray-400 leading-relaxed font-sans">
+                                    {group.useCase}
+                                </p>
+                            </div>
+                        </div>
+                    ))}
+                </div>
             </div>
         </section>
     );
 };
+

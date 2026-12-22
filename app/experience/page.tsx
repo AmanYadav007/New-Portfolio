@@ -5,7 +5,7 @@ import { ExperienceCard } from '@/components/experience/ExperienceCard';
 
 const experiences = [
     {
-        company: 'Spotter Labs',
+        company: 'Spotter AI',
         role: 'Full Stack Engineer',
         problem: 'Complex logistics and fleet data needed to be usable and actionable.',
         solution: 'Built scalable React applications, real-time dashboards, GraphQL integrations, payment flows, and interactive maps.',
