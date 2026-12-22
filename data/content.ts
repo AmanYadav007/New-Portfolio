@@ -4,7 +4,7 @@ export const profile = {
   tagline:
     "I build things people use, from enterprise websites to AI products. I start with the problem, not the code, and I like owning what I ship.",
   location: "Mumbai, India",
-  relocation: "Open to relocating to Seattle",
+  relocation: "Open to relocating",
   email: "amanry3000@gmail.com",
   linkedin: "https://www.linkedin.com/in/aman-yadav-9144021a3/",
   github: "https://github.com/AmanYadav007",
@@ -141,7 +141,7 @@ export const story = [
 export const drives = [
   { title: "What drives me", text: "I don't start with code. I start with the problem: messy requirements, real users, real constraints. I believe good software starts with empathy and ends with clarity." },
   { title: "How I work", text: "AI-native. I set the approach, check the work and own what ships. I use Claude Code with custom agents, skills and MCP every day, and I stay close to users, including leading customer support at Spotter AI." },
-  { title: "What's next", text: "I want to build real-time AI products at an AI lab, where models are designed for it from the ground up. I'm based in Mumbai and open to relocating to Seattle." },
+  { title: "What's next", text: "I want to build real-time AI products at an AI lab, where models are designed for it from the ground up. I'm based in Mumbai and open to relocating." },
 ];
 
 export const journey = [

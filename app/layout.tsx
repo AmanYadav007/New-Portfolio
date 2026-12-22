@@ -10,7 +10,7 @@ export const viewport: Viewport = {
 
 const title = "Aman Yadav | Product Engineer";
 const description =
-  "I'm Aman Yadav, a product engineer from Mumbai. I build things people use, from enterprise websites to real-time AI products. Full-stack at Spotter AI, founder of BwithU. Open to relocating to Seattle.";
+  "I'm Aman Yadav, a product engineer from Mumbai. I build things people use, from enterprise websites to real-time AI products. Full-stack at Spotter AI, founder of BwithU. Open to relocating.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://amanypolio.netlify.app/"),
